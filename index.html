@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mizan for Android</title>
+<style>
+:root {
+  --paper: #F6F4EF; --surface: #FFFFFF; --sunken: #EFECE5;
+  --hairline: #E7E3DA; --hairline-strong: #D6D0C3;
+  --ink: #14171A; --muted: #5C636B;
+  --pine: #115E49; --pine-ink: #F6F4EF; --pine-tint: #E3EEEA;
+  --terra: #C93B2B; --terra-tint: #FCECE9;
+  --shadow: 0 1px 12px rgba(17, 19, 21, 0.04);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #121513; --surface: #191D1B; --sunken: #202522;
+    --hairline: #2A302C; --hairline-strong: #3A413C;
+    --ink: #F6F4EF; --muted: #9AA1A8;
+    --pine: #6FC2A4; --pine-ink: #0E2A22; --pine-tint: rgba(111, 194, 164, 0.14);
+    --terra: #F2937F; --terra-tint: rgba(242, 147, 127, 0.14);
+    --shadow: none;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 40px 20px 60px; background: var(--paper); color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px; line-height: 1.6;
+}
+main { max-width: 640px; margin: 0 auto; }
+h1 { font-size: 34px; font-weight: 700; letter-spacing: -0.5px; margin: 0; }
+.tagline { color: var(--muted); margin: 4px 0 0; font-size: 17px; }
+header { margin: 0 4px 24px; }
+h2 { font-size: 20px; font-weight: 700; margin: 0 0 12px; }
+h3 { font-size: 17px; font-weight: 700; margin: 0; }
+h4 { font-size: 13px; font-weight: 700; margin: 18px 0 6px; }
+h4:first-child { margin-top: 0; }
+.card {
+  background: var(--surface); border: 1px solid var(--hairline);
+  border-radius: 18px; padding: 26px 28px; margin: 0 0 20px;
+  box-shadow: var(--shadow);
+}
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+.current-line { margin: 0 0 14px; }
+.button {
+  display: block; background: var(--pine); color: var(--pine-ink);
+  border-radius: 14px; padding: 16px; text-align: center;
+  font-size: 17px; font-weight: 700; text-decoration: none; margin: 0 0 12px;
+}
+ol, ul { margin: 0; padding-left: 22px; }
+li { margin: 8px 0; }
+.chip {
+  display: inline-block; border-radius: 999px; font-size: 12px; font-weight: 600;
+  padding: 2px 10px;
+}
+.chip.current { background: var(--pine-tint); color: var(--pine); }
+.chip.withdrawn { background: var(--terra-tint); color: var(--terra); }
+.version-head { margin: 0 0 4px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.version-date { color: var(--muted); font-size: 14px; margin: 0 0 10px; }
+.download-link {
+  color: var(--pine); font-weight: 600; text-decoration: none;
+  display: inline-block; margin: 4px 0 0;
+}
+.unavailable { color: var(--muted); margin: 4px 0 0; font-size: 14px; }
+.notes ul { margin: 4px 0 0; }
+footer { color: var(--muted); font-size: 14px; margin: 28px 4px 0; }
+@media (max-width: 480px) {
+  body { padding: 24px 14px 40px; }
+  h1 { font-size: 28px; }
+  .card { padding: 20px; border-radius: 14px; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Mizan</h1>
+<p class="tagline">Clarity for every rupee, dollar and asset.</p>
+</header>
+<section class="card">
+<h2>Download Mizan for Android</h2>
+<p class="muted current-line">Current version 2.1.0 · released 10 December 2026</p>
+<a class="button" href="https://github.com/MuhammadBilal1234/mizan-downloads/releases/latest/download/mizan.apk">Download Mizan</a>
+<p class="muted small">Free. Works on most Android phones from recent years.</p>
+</section>
+<section class="card">
+<h2>How to install</h2>
+<ol>
+<li>Tap <strong>Download Mizan</strong> above. The app file downloads through your browser.</li>
+<li>Open the file, from the finished download or your Downloads folder.</li>
+<li>Android will ask you to allow installs from this source. Allow it, then tap <strong>Install</strong>.</li>
+<li>Open Mizan and sign in with your email.</li>
+</ol>
+</section>
+<section class="card">
+<h2>Already have an older Mizan?</h2>
+<p>If Settings in your app has no <strong>Check for updates</strong>, you need to reinstall once. Everything that has synced comes back when you sign in. After that, Mizan updates from inside the app.</p>
+<ol>
+<li>Connect the old app to the internet and let everything finish syncing. Check that nothing says it is waiting to sync.</li>
+<li>Make sure you know the email and password you sign in with. If entries will not sync, stop here and do not uninstall.</li>
+<li>Uninstall the old app.</li>
+<li>Install with the <strong>Download Mizan</strong> button above and sign in. Set your theme and app lock again.</li>
+</ol>
+</section>
+<section>
+<h2>Past versions</h2>
+<article class="card">
+<div class="version-head"><h3>Mizan 2.1.0</h3><span class="chip current">current</span></div>
+<p class="version-date">10 December 2026</p>
+<a class="download-link" href="https://github.com/MuhammadBilal1234/mizan-downloads/releases/download/v2.1.0/mizan.apk">Download this version</a>
+<div class="notes">
+<h4>New</h4><ul><li>Mizan now tells you when a new version is ready, and updates in a few taps (Android).</li></ul>
+</div>
+</article>
+</section>
+<footer>Downloads are hosted on GitHub. Mizan is free and tells you when a new version is ready.</footer>
+</main>
+</body>
+</html>
